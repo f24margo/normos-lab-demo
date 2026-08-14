@@ -1,5 +1,5 @@
 {
-  "version": "0.2.2-draft",
+  "version": "0.3.0-draft",
   "lang": "uk",
   "domain": "msu",
   "total": 87,
@@ -16,7 +16,8 @@
         "затверджується"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -33,7 +34,8 @@
         "підписувати"
       ],
       "modality": "OBL",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Голова"
       ],
@@ -48,7 +50,8 @@
         "делеговано"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "delegate",
+      "transition_type_status": "needs_review",
       "typical_agents": [
         "Рада"
       ],
@@ -64,7 +67,8 @@
         "заборонити"
       ],
       "modality": "PROH",
-      "category": "скасувальний",
+      "transition_type": "terminate",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -80,7 +84,8 @@
         "голосування"
       ],
       "modality": "PERM",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Депутат",
         "Рада"
@@ -97,7 +102,8 @@
         "призначити"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада",
         "Голова"
@@ -114,7 +120,8 @@
         "скасувати"
       ],
       "modality": "POW",
-      "category": "скасувальний",
+      "transition_type": "terminate",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -131,7 +138,8 @@
         "ухвалено"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -146,7 +154,8 @@
         "звітував"
       ],
       "modality": "OBL",
-      "category": "контрольний",
+      "transition_type": "control",
+      "transition_type_status": "default",
       "typical_agents": [
         "Голова",
         "Секретар"
@@ -163,7 +172,8 @@
         "розглядати"
       ],
       "modality": "OBL",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада",
         "Комісія"
@@ -180,7 +190,8 @@
         "створити"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -196,7 +207,8 @@
         "провести"
       ],
       "modality": "OBL",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада",
         "Голова"
@@ -214,7 +226,8 @@
         "приймається"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -230,7 +243,8 @@
         "надати"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада",
         "Голова"
@@ -246,7 +260,8 @@
         "проконтролювати"
       ],
       "modality": "OBL",
-      "category": "контрольний",
+      "transition_type": "control",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада",
         "Комісія"
@@ -262,7 +277,8 @@
         "відкликано"
       ],
       "modality": "POW",
-      "category": "скасувальний",
+      "transition_type": "terminate",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -278,7 +294,8 @@
         "забезпечувати"
       ],
       "modality": "OBL",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Голова",
         "Секретар"
@@ -295,7 +312,8 @@
         "відкрити"
       ],
       "modality": "POW",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Голова"
       ],
@@ -311,7 +329,8 @@
         "закрити"
       ],
       "modality": "POW",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Голова"
       ],
@@ -327,7 +346,8 @@
         "скликається"
       ],
       "modality": "POW",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Голова"
       ],
@@ -343,7 +363,8 @@
         "зобов'язує"
       ],
       "modality": "OBL",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -359,7 +380,8 @@
         "дозволяється"
       ],
       "modality": "PERM",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -374,7 +396,8 @@
         "ініційовано"
       ],
       "modality": "POW",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Голова",
         "Депутат"
@@ -390,7 +413,8 @@
         "уповноважено"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "delegate",
+      "transition_type_status": "needs_review",
       "typical_agents": [
         "Рада"
       ],
@@ -406,7 +430,8 @@
         "зареєструвати"
       ],
       "modality": "OBL",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Секретар"
       ],
@@ -421,7 +446,8 @@
         "повідомлено"
       ],
       "modality": "OBL",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Секретар",
         "Голова"
@@ -438,7 +464,8 @@
         "внести"
       ],
       "modality": "PERM",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Депутат"
       ],
@@ -453,7 +480,8 @@
         "опубліковано"
       ],
       "modality": "OBL",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Секретар"
       ],
@@ -469,7 +497,8 @@
         "призупинити"
       ],
       "modality": "POW",
-      "category": "скасувальний",
+      "transition_type": "terminate",
+      "transition_type_status": "default",
       "typical_agents": [
         "Голова",
         "Рада"
@@ -486,7 +515,8 @@
         "виконати"
       ],
       "modality": "OBL",
-      "category": "контрольний",
+      "transition_type": "state_change",
+      "transition_type_status": "needs_review",
       "typical_agents": [
         "Голова",
         "Виконком"
@@ -503,7 +533,8 @@
         "звільнити"
       ],
       "modality": "POW",
-      "category": "скасувальний",
+      "transition_type": "terminate",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -519,7 +550,8 @@
         "обрати"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада",
         "Громада"
@@ -536,7 +568,8 @@
         "змінити"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -551,7 +584,8 @@
         "регламентовано"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -565,7 +599,8 @@
         "розпоряджається"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада",
         "Голова"
@@ -580,7 +615,8 @@
         "координує"
       ],
       "modality": "OBL",
-      "category": "контрольний",
+      "transition_type": "control",
+      "transition_type_status": "default",
       "typical_agents": [
         "Голова",
         "Виконком"
@@ -596,7 +632,8 @@
         "залучено"
       ],
       "modality": "PERM",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада",
         "Голова"
@@ -611,7 +648,8 @@
         "дотримується"
       ],
       "modality": "OBL",
-      "category": "контрольний",
+      "transition_type": "state_change",
+      "transition_type_status": "needs_review",
       "typical_agents": [
         "Депутат",
         "Голова"
@@ -626,7 +664,8 @@
         "відповідає"
       ],
       "modality": "OBL",
-      "category": "контрольний",
+      "transition_type": "state_change",
+      "transition_type_status": "needs_review",
       "typical_agents": [
         "Голова",
         "Секретар"
@@ -643,7 +682,8 @@
         "подати"
       ],
       "modality": "PERM",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Депутат"
       ],
@@ -658,7 +698,8 @@
         "відхилено"
       ],
       "modality": "POW",
-      "category": "скасувальний",
+      "transition_type": "terminate",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -673,7 +714,8 @@
         "профінансовано"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -689,7 +731,8 @@
         "передати"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -704,7 +747,8 @@
         "встановлено"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -719,7 +763,8 @@
         "сплачено"
       ],
       "modality": "OBL",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [],
       "status": "draft"
     },
@@ -731,7 +776,8 @@
         "адмініструє"
       ],
       "modality": "OBL",
-      "category": "контрольний",
+      "transition_type": "control",
+      "transition_type_status": "default",
       "typical_agents": [
         "Виконком"
       ],
@@ -746,7 +792,8 @@
         "вилучено"
       ],
       "modality": "POW",
-      "category": "скасувальний",
+      "transition_type": "terminate",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -760,7 +807,8 @@
         "користується"
       ],
       "modality": "PERM",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [],
       "status": "draft"
     },
@@ -773,7 +821,8 @@
         "доручено"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "delegate",
+      "transition_type_status": "needs_review",
       "typical_agents": [
         "Голова",
         "Рада"
@@ -789,7 +838,8 @@
         "стягнуто"
       ],
       "modality": "POW",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -804,7 +854,8 @@
         "поінформовано"
       ],
       "modality": "OBL",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Секретар",
         "Голова"
@@ -820,7 +871,8 @@
         "гарантовано"
       ],
       "modality": "OBL",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -836,7 +888,8 @@
         "вирішити"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -852,7 +905,8 @@
         "визначити"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -867,7 +921,8 @@
         "здійснено"
       ],
       "modality": "OBL",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Голова",
         "Виконком"
@@ -884,7 +939,8 @@
         "утворити"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -899,7 +955,8 @@
         "об'єднано"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -915,7 +972,8 @@
         "ліквідувати"
       ],
       "modality": "POW",
-      "category": "скасувальний",
+      "transition_type": "terminate",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -930,7 +988,8 @@
         "реорганізовано"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -945,7 +1004,8 @@
         "перерозподілено"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -961,7 +1021,8 @@
         "скласти"
       ],
       "modality": "OBL",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Секретар"
       ],
@@ -976,7 +1037,8 @@
         "заміщено"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -991,7 +1053,8 @@
         "представлено"
       ],
       "modality": "PERM",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Депутат",
         "Голова"
@@ -1008,11 +1071,13 @@
         "взяти"
       ],
       "modality": "PERM",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Депутат"
       ],
-      "status": "draft"
+      "status": "draft",
+      "review_note": "Гола лема 'брати' полісемічна (взяти участь / взяти кредит / взяти відповідальність). Ризик хибних спрацювань матчера. Розглянути складену лему 'брати участь' або вимогу co-occurrence."
     },
     {
       "id": "V065",
@@ -1022,11 +1087,13 @@
         "утримується"
       ],
       "modality": "PERM",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Депутат"
       ],
-      "status": "draft"
+      "status": "draft",
+      "review_note": "'Утримуватися' в PERM стосується лише 'утримуватися при голосуванні'. Поза цим контекстом — інший, часто протилежний за духом сенс (утримуватися від дії ~ PROH-подібне). Перевірити на реальних текстах."
     },
     {
       "id": "V066",
@@ -1037,7 +1104,8 @@
         "задоволено"
       ],
       "modality": "POW",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -1051,7 +1119,8 @@
         "співпрацює"
       ],
       "modality": "PERM",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -1066,7 +1135,8 @@
         "реалізовано"
       ],
       "modality": "OBL",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Виконком"
       ],
@@ -1081,7 +1151,8 @@
         "акумульовано"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -1097,7 +1168,8 @@
         "ввести"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -1112,7 +1184,8 @@
         "запроваджено"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -1128,7 +1201,8 @@
         "видати"
       ],
       "modality": "POW",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Голова",
         "Секретар"
@@ -1144,7 +1218,8 @@
         "розпущено"
       ],
       "modality": "POW",
-      "category": "скасувальний",
+      "transition_type": "terminate",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -1159,7 +1234,8 @@
         "сформовано"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -1174,7 +1250,8 @@
         "спрямовано"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -1190,7 +1267,8 @@
         "отримати"
       ],
       "modality": "PERM",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [],
       "status": "draft"
     },
@@ -1203,7 +1281,8 @@
         "розподілено"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -1218,7 +1297,8 @@
         "обчислено"
       ],
       "modality": "OBL",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Виконком"
       ],
@@ -1233,9 +1313,11 @@
         "втрачено"
       ],
       "modality": "PROH",
-      "category": "скасувальний",
+      "transition_type": "terminate",
+      "transition_type_status": "default",
       "typical_agents": [],
-      "status": "draft"
+      "status": "draft",
+      "review_note": "Ймовірно наслідок (automatic consequence), а не деонтичний PROH — суб'єкт не 'порушує заборону', а автоматично втрачає статус за умовою. Розглянути окрему немодальну категорію 'CONSEQUENCE'."
     },
     {
       "id": "V080",
@@ -1245,7 +1327,8 @@
         "належить"
       ],
       "modality": "PERM",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [],
       "status": "draft"
     },
@@ -1258,7 +1341,8 @@
         "відчужено"
       ],
       "modality": "POW",
-      "category": "скасувальний",
+      "transition_type": "terminate",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -1272,7 +1356,8 @@
         "благоустроює"
       ],
       "modality": "OBL",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Виконком"
       ],
@@ -1286,7 +1371,8 @@
         "перепідпорядковує"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -1302,7 +1388,8 @@
         "повернути"
       ],
       "modality": "OBL",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [],
       "status": "draft"
     },
@@ -1315,7 +1402,8 @@
         "оскаржено"
       ],
       "modality": "PERM",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Депутат",
         "Громадянин"
@@ -1331,7 +1419,8 @@
         "присвоєно"
       ],
       "modality": "POW",
-      "category": "конститутивний",
+      "transition_type": "create",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
@@ -1346,12 +1435,14 @@
         "заохочено"
       ],
       "modality": "POW",
-      "category": "процедурний",
+      "transition_type": "procedure",
+      "transition_type_status": "default",
       "typical_agents": [
         "Рада"
       ],
       "status": "draft"
     }
   ],
-  "last_updated": "2026-07-28"
+  "last_updated": "2026-08-14",
+  "changelog_note": "0.3.0: поле 'category' перейменовано на 'transition_type' (NKS-011). Додано 'transition_type_status' (default/needs_review). 7 лем переглянуто вручну (delegate x3, state_change x3) — потребують підтвердження через triage. 3 леми отримали 'review_note' для подальшого ревью (V079, V064, V065)."
 }
