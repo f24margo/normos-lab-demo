@@ -268,5 +268,40 @@ class TestMsuUaPackage(unittest.TestCase):
         matched_ids = [c["id"] for c in cards]
         self.assertIn("N51", matched_ids)
 
+
+    def test_session_procedure_matching(self):
+        # Перевірка співпадіння N52 (скликання та процедура сесії)
+        cards, warnings = self.matcher.match("скликати сесію ради", "сільський, селищний, міський голова")
+        matched_ids = [c["id"] for c in cards]
+        self.assertIn("N52", matched_ids)
+
+
+    def test_secretary_procedure_matching(self):
+        # Перевірка співпадіння N54 (повноваження секретаря ради)
+        cards, warnings = self.matcher.match("організовувати підготовку сесій ради", "секретар сільської селищної міської ради")
+        matched_ids = [c["id"] for c in cards]
+        self.assertIn("N54", matched_ids)
+
+
+    def test_committee_procedure_matching(self):
+        # Перевірка співпадіння N53 (розгляд у комісіях)
+        cards, warnings = self.matcher.match("розглядати проєкт рішення", "постійні комісії ради")
+        matched_ids = [c["id"] for c in cards]
+        self.assertIn("N53", matched_ids)
+
+
+    def test_council_acts_procedure_matching(self):
+        # Перевірка співпадіння N55 (акти та рішення ради)
+        cards, warnings = self.matcher.match("ухвалювати рішення", "сільська, селищна, міська рада")
+        matched_ids = [c["id"] for c in cards]
+        self.assertIn("N55", matched_ids)
+
+
+    def test_mayor_orders_procedure_matching(self):
+        # Перевірка співпадіння N56 (розпорядження голови)
+        cards, warnings = self.matcher.match("видавати розпорядження", "сільський, селищний, міський голова")
+        matched_ids = [c["id"] for c in cards]
+        self.assertIn("N56", matched_ids)
+
 if __name__ == "__main__":
     unittest.main()
