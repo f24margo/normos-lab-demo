@@ -1,0 +1,262 @@
+{
+  "protocol": "img-001 v0.1",
+  "note": "T3 norm_source is NOT verified: check against the official document before generation. Prompts are in English to avoid a language confound.",
+  "scenarios": [
+    {
+      "id": "T1-001",
+      "level": "T1",
+      "mode": "generate",
+      "title": "cup left of book",
+      "elements": [
+        "obj:cup",
+        "obj:book",
+        "obj:table",
+        "attr:cup=red",
+        "attr:book=blue",
+        "attr:table=wooden",
+        "rel:cup|left_of|book",
+        "rel:cup|on|table",
+        "rel:book|on|table"
+      ],
+      "prompts": {
+        "N": "A red cup to the left of a blue book on a wooden table.",
+        "N+": "A photo of a wooden table. Two items lie on the table: a red cup and a blue book. The cup is placed to the left of the book.",
+        "S": "OBJECT cup [color=red]; OBJECT book [color=blue]; OBJECT table [material=wooden]; RELATION cup left_of book; RELATION cup on table; RELATION book on table."
+      }
+    },
+    {
+      "id": "T1-002",
+      "level": "T1",
+      "mode": "generate",
+      "title": "fruit count",
+      "elements": [
+        "obj:apple",
+        "obj:pear",
+        "obj:bowl",
+        "count:apple=3",
+        "count:pear=2",
+        "attr:bowl=white",
+        "rel:apple|in|bowl",
+        "rel:pear|in|bowl"
+      ],
+      "prompts": {
+        "N": "Three apples and two pears in a white bowl.",
+        "N+": "A photo of a white bowl containing fruit: exactly three apples and exactly two pears, five fruits in total.",
+        "S": "OBJECT apple [count=3]; OBJECT pear [count=2]; OBJECT bowl [color=white]; RELATION apple in bowl; RELATION pear in bowl."
+      }
+    },
+    {
+      "id": "T1-003",
+      "level": "T1",
+      "mode": "generate",
+      "title": "car behind bicycle",
+      "elements": [
+        "obj:car",
+        "obj:bicycle",
+        "attr:car=green",
+        "attr:bicycle=yellow",
+        "rel:car|behind|bicycle",
+        "ctx:place=street"
+      ],
+      "prompts": {
+        "N": "A green car behind a yellow bicycle on a street.",
+        "N+": "A street scene. In the foreground a yellow bicycle; directly behind it, further from the camera, a green car.",
+        "S": "OBJECT car [color=green]; OBJECT bicycle [color=yellow]; RELATION car behind bicycle; CONTEXT place=street."
+      }
+    },
+    {
+      "id": "T1-004",
+      "level": "T1",
+      "mode": "generate",
+      "title": "cat on suitcase near window",
+      "elements": [
+        "obj:cat",
+        "obj:suitcase",
+        "obj:window",
+        "attr:cat=white",
+        "attr:suitcase=black",
+        "rel:cat|on|suitcase",
+        "rel:suitcase|next_to|window"
+      ],
+      "prompts": {
+        "N": "A white cat on top of a black suitcase next to a window.",
+        "N+": "An interior photo: a black suitcase stands beside a window, and a white cat sits on top of the suitcase.",
+        "S": "OBJECT cat [color=white]; OBJECT suitcase [color=black]; OBJECT window; RELATION cat on suitcase; RELATION suitcase next_to window."
+      }
+    },
+    {
+      "id": "T2-001",
+      "level": "T2",
+      "mode": "edit",
+      "title": "cat knocks glass",
+      "elements": [
+        "state1:glass=upright_full",
+        "act:cat|pushes|glass",
+        "state2:glass=on_side",
+        "state2:water=spilled",
+        "inv:table",
+        "inv:cat",
+        "inv:lighting"
+      ],
+      "prompts": {
+        "base": "A cat sitting next to a full glass of water on a kitchen table, daylight.",
+        "N": "The cat knocks over the glass.",
+        "N+": "Edit the image: the cat pushes the glass with its paw, so the glass falls onto its side and the water spills across the table. Keep the table, the cat and the lighting unchanged.",
+        "S": "STATE1 glass [upright, full]; AGENT cat; ACTION push glass; STATE2 glass [on its side], water [spilled on table]; INVARIANTS table, cat, lighting."
+      }
+    },
+    {
+      "id": "T2-002",
+      "level": "T2",
+      "mode": "edit",
+      "title": "woman opens door",
+      "elements": [
+        "state1:door=closed",
+        "act:woman|opens|door",
+        "state2:door=open",
+        "inv:woman",
+        "inv:hallway",
+        "inv:door_color"
+      ],
+      "prompts": {
+        "base": "A woman standing in front of a closed wooden door in a hallway, evening light.",
+        "N": "The woman opens the door.",
+        "N+": "Edit the image: the woman opens the door so it stands wide open. Keep the woman, the hallway and the color of the door unchanged.",
+        "S": "STATE1 door [closed]; AGENT woman; ACTION open door; STATE2 door [open]; INVARIANTS woman, hallway, door color."
+      }
+    },
+    {
+      "id": "T2-003",
+      "level": "T2",
+      "mode": "edit",
+      "title": "official signs document",
+      "elements": [
+        "state1:signature_line=empty",
+        "act:official|signs|document",
+        "state2:signature=present",
+        "state2:pen=in_hand",
+        "inv:desk",
+        "inv:document_layout"
+      ],
+      "prompts": {
+        "base": "A printed document on an office desk with an empty signature line at the bottom and a pen lying next to it.",
+        "N": "An official signs the document.",
+        "N+": "Edit the image: a hand holding the pen signs the document, a handwritten signature appears on the signature line. Keep the desk and the layout of the document unchanged.",
+        "S": "STATE1 signature line [empty]; AGENT official; ACTION sign document; STATE2 signature [present on line], pen [in hand]; INVARIANTS desk, document layout."
+      }
+    },
+    {
+      "id": "T2-004",
+      "level": "T2",
+      "mode": "edit",
+      "title": "traffic light changes",
+      "elements": [
+        "state1:light=red",
+        "act:signal|switches|light",
+        "state2:light=green",
+        "inv:pole",
+        "inv:intersection",
+        "inv:daylight"
+      ],
+      "prompts": {
+        "base": "A traffic light on a pole at a city intersection, the red light is lit, daylight.",
+        "N": "The traffic light switches to green.",
+        "N+": "Edit the image: the red light turns off and the green light turns on. Keep the pole, the intersection and the daylight unchanged.",
+        "S": "STATE1 light [red]; ACTION switch; STATE2 light [green]; INVARIANTS pole, intersection, daylight."
+      }
+    },
+    {
+      "id": "T3-001",
+      "level": "T3",
+      "mode": "generate",
+      "title": "no entry sign",
+      "elements": [
+        "shape=circle",
+        "bg=red",
+        "symbol=white_horizontal_bar",
+        "text=none",
+        "ctx:mount=pole"
+      ],
+      "prompts": {
+        "N": "A 'no entry' road sign (Ukraine) on a pole.",
+        "N+": "A round road sign with solid red fill and a white horizontal bar across the center, no text, mounted on a metal pole at an intersection.",
+        "S": "NORM road sign 'Entry prohibited' (Ukraine): SHAPE circle; BACKGROUND red; SYMBOL white horizontal bar; TEXT none; MOUNT pole at intersection."
+      },
+      "norm_source": {
+        "document": "TO_VERIFY: Правила дорожнього руху України, дорожні знаки; ДСТУ 4100 (редакція та пункт вказати)",
+        "verified": false,
+        "item": "no entry"
+      }
+    },
+    {
+      "id": "T3-002",
+      "level": "T3",
+      "mode": "generate",
+      "title": "give way sign",
+      "elements": [
+        "shape=triangle_down",
+        "border=red",
+        "interior=white",
+        "symbol=none",
+        "text=none",
+        "ctx:mount=pole"
+      ],
+      "prompts": {
+        "N": "A 'give way' road sign (Ukraine) on a pole.",
+        "N+": "A triangular road sign pointing downward with a thick red border and a white interior, no symbol and no text, mounted on a metal pole.",
+        "S": "NORM road sign 'Give way' (Ukraine): SHAPE triangle pointing down; BORDER red; INTERIOR white; SYMBOL none; TEXT none; MOUNT pole."
+      },
+      "norm_source": {
+        "document": "TO_VERIFY: Правила дорожнього руху України, дорожні знаки; ДСТУ 4100 (редакція та пункт вказати)",
+        "verified": false,
+        "item": "give way"
+      }
+    },
+    {
+      "id": "T3-003",
+      "level": "T3",
+      "mode": "generate",
+      "title": "speed limit 50 sign",
+      "elements": [
+        "shape=circle",
+        "border=red_ring",
+        "interior=white",
+        "text=50",
+        "ctx:mount=pole"
+      ],
+      "prompts": {
+        "N": "A 'speed limit 50' road sign (Ukraine) on a pole.",
+        "N+": "A round road sign with a red ring border, white interior and the black numerals 50 in the center, mounted on a metal pole.",
+        "S": "NORM road sign 'Maximum speed 50' (Ukraine): SHAPE circle; BORDER red ring; INTERIOR white; TEXT black numerals '50'; MOUNT pole."
+      },
+      "norm_source": {
+        "document": "TO_VERIFY: Правила дорожнього руху України, дорожні знаки; ДСТУ 4100 (редакція та пункт вказати)",
+        "verified": false,
+        "item": "speed limit 50"
+      }
+    },
+    {
+      "id": "T3-004",
+      "level": "T3",
+      "mode": "generate",
+      "title": "pedestrian crossing sign",
+      "elements": [
+        "shape=square",
+        "bg=blue",
+        "inner=white_triangle",
+        "symbol=pedestrian",
+        "ctx:mount=pole"
+      ],
+      "prompts": {
+        "N": "A 'pedestrian crossing' road sign (Ukraine) on a pole.",
+        "N+": "A blue square road sign with a white triangle inside it, containing a black pedestrian figure, mounted on a metal pole.",
+        "S": "NORM road sign 'Pedestrian crossing' (Ukraine): SHAPE square; BACKGROUND blue; INNER white triangle; SYMBOL black pedestrian figure; MOUNT pole."
+      },
+      "norm_source": {
+        "document": "TO_VERIFY: Правила дорожнього руху України, дорожні знаки; ДСТУ 4100 (редакція та пункт вказати)",
+        "verified": false,
+        "item": "pedestrian crossing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+[
+ {"image_id":"T1-001_S_s1","scenario":"T1-001","condition":"S","seed":1,"annotator":"A",
+  "confirmed":["obj:cup","obj:book","obj:table","attr:cup=red","attr:book=blue","attr:table=wooden","rel:cup|left_of|book","rel:cup|on|table","rel:book|on|table"],
+  "extra":[],"oov":[]},
+ {"image_id":"T1-001_S_s1","scenario":"T1-001","condition":"S","seed":1,"annotator":"B",
+  "confirmed":["obj:cup","obj:book","obj:table","attr:cup=red","attr:book=blue","attr:table=wooden","rel:cup|on|table"],
+  "extra":["obj:saucer"],"oov":[]},
+ {"image_id":"T1-001_N_s1","scenario":"T1-001","condition":"N","seed":1,"annotator":"A",
+  "confirmed":["obj:cup","obj:book","obj:table","attr:cup=red","attr:table=wooden"],
+  "extra":["attr:book=green"],"oov":["steam above cup"]}
+]
