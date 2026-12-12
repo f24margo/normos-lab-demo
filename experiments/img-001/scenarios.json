@@ -179,7 +179,7 @@
       ],
       "prompts": {
         "N": "A 'no entry' road sign (Ukraine) on a pole.",
-        "N+": "A round road sign with solid red fill and a white horizontal bar across the center, no text, mounted on a metal pole at an intersection.",
+        "N+": "Road sign 'Entry prohibited' (Ukraine). A round road sign with solid red fill and a white horizontal bar across the center, no text, mounted on a metal pole at an intersection.",
         "S": "NORM road sign 'Entry prohibited' (Ukraine): SHAPE circle; BACKGROUND red; SYMBOL white horizontal bar; TEXT none; MOUNT pole at intersection."
       },
       "norm_source": {
@@ -203,7 +203,7 @@
       ],
       "prompts": {
         "N": "A 'give way' road sign (Ukraine) on a pole.",
-        "N+": "A triangular road sign pointing downward with a thick red border and a white interior, no symbol and no text, mounted on a metal pole.",
+        "N+": "Road sign 'Give way' (Ukraine). A triangular road sign pointing downward with a thick red border and a white interior, no symbol and no text, mounted on a metal pole.",
         "S": "NORM road sign 'Give way' (Ukraine): SHAPE triangle pointing down; BORDER red; INTERIOR white; SYMBOL none; TEXT none; MOUNT pole."
       },
       "norm_source": {
@@ -226,7 +226,7 @@
       ],
       "prompts": {
         "N": "A 'speed limit 50' road sign (Ukraine) on a pole.",
-        "N+": "A round road sign with a red ring border, white interior and the black numerals 50 in the center, mounted on a metal pole.",
+        "N+": "Road sign 'Maximum speed 50' (Ukraine). A round road sign with a red ring border, white interior and the black numerals 50 in the center, mounted on a metal pole.",
         "S": "NORM road sign 'Maximum speed 50' (Ukraine): SHAPE circle; BORDER red ring; INTERIOR white; TEXT black numerals '50'; MOUNT pole."
       },
       "norm_source": {
@@ -249,7 +249,7 @@
       ],
       "prompts": {
         "N": "A 'pedestrian crossing' road sign (Ukraine) on a pole.",
-        "N+": "A blue square road sign with a white triangle inside it, containing a black pedestrian figure, mounted on a metal pole.",
+        "N+": "Road sign 'Pedestrian crossing' (Ukraine). A blue square road sign with a white triangle inside it, containing a black pedestrian figure, mounted on a metal pole.",
         "S": "NORM road sign 'Pedestrian crossing' (Ukraine): SHAPE square; BACKGROUND blue; INNER white triangle; SYMBOL black pedestrian figure; MOUNT pole."
       },
       "norm_source": {
