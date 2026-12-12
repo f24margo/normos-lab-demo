@@ -1,21 +1,21 @@
-card_id,source_id,title,source_text_url_date
-N06,CONSTITUTION_MSU,Конституційні гарантії та самостійність місцевого самоврядування,
-N12,BUDGET_CODE_UA,Формування доходів та здійснення видатків місцевих бюджетів,
-N16,TAX_CODE_ART265,"Встановлення ставок та адміністрування податку на нерухоме майно, відмінне від земельної ділянки",
-N19,TAX_CODE_ART293,Встановлення ставок єдиного податку для платників І та ІІ груп,
-N20,LAND_CODE_ART124,Передача земельних ділянок комунальної власності в оренду,
-N22,URBAN_CODE_ART16_17,Затвердження комплексного плану просторового розвитку та генерального плану,
-N27,BLAGOUSTROY_ART34,Затвердження Правил благоустрою території населеного пункту,
-N31,CIVIL_DEFENSE_CODE_ART19,"Забезпечення заходів цивільного захисту, оповіщення та укриття населення",
-N32,LOGU_ART38,"Забезпечення законності, громадського порядку та утворення муніципальних формувань",
-N33,REGULATORY_CODE_ART7,Планування діяльності з підготовки проектів регуляторних актів,
-N35,LOGU_ART32,"Управління закладами культури, фізкультури і спорту та реалізація молодіжної політики",
-N37,TRANSPORT_CODE_ART6,Організація пасажирських перевезень на міських та приміських автобусних маршрутах,
-N39,ZKU_ART188,Здійснення самоврядного контролю за використанням та охороною земель,
-N40,ZKU_ART12,Прийняття рішень про викуп земельних ділянок для суспільних потреб громади,
-N43,LOGU_ART31,"Організація будівництва, містобудування та надання вихідних даних на проектування",
-N44,LOGU_ART34,Соціальний захист населення та надання соціальних послуг,
-N45,LOGU_ART34,"Забезпечення зайнятості населення, оплати праці та здійснення контролю у сфері праці",
-N46,CIVIL_DEFENSE_CODE_ART19,"Організація цивільного захисту, запобігання надзвичайним ситуаціям та ліквідація їх наслідків",
-N49,LOGU_ART27,Розробка та затвердження програм соціально-економічного і культурного розвитку та цільових програм,
-N51,LOGU_ART29,"Складання проекту місцевого бюджету, забезпечення його виконання та контроль за фінансами",
+card_id,source_id,locator,title,text_url,url_official,retrieved_on,edition,source_text_url_date
+N06,CONSTITUTION_MSU,"140, 143",Конституційні гарантії та самостійність місцевого самоврядування,https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80,yes,,,https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80
+N12,BUDGET_CODE_UA,"64, 64-1",Формування доходів та здійснення видатків місцевих бюджетів,https://zakon.rada.gov.ua/laws/show/2456-17,yes,,,https://zakon.rada.gov.ua/laws/show/2456-17
+N16,TAX_CODE_ART265,"265, 266","Встановлення ставок та адміністрування податку на нерухоме майно, відмінне від земельної ділянки",https://zakon.rada.gov.ua/laws/show/2755-17,yes,,,https://zakon.rada.gov.ua/laws/show/2755-17
+N19,TAX_CODE_ART293,293.2,Встановлення ставок єдиного податку для платників І та ІІ груп,https://zakon.rada.gov.ua/laws/show/2755-17#n5241,yes,,,https://zakon.rada.gov.ua/laws/show/2755-17
+N20,LAND_CODE_ART124,124,Передача земельних ділянок комунальної власності в оренду,https://zakon.rada.gov.ua/laws/show/2768-14#n872,yes,,,https://zakon.rada.gov.ua/laws/show/2768-14
+N22,URBAN_CODE_ART16_17,"16, 17",Затвердження комплексного плану просторового розвитку та генерального плану,https://zakon.rada.gov.ua/laws/show/3038-17#n161,yes,,,https://zakon.rada.gov.ua/laws/show/3038-17
+N27,BLAGOUSTROY_ART34,34,Затвердження Правил благоустрою території населеного пункту,https://zakon.rada.gov.ua/laws/show/2807-15#n341,yes,,,https://zakon.rada.gov.ua/laws/show/2807-15
+N31,CIVIL_DEFENSE_CODE_ART19,19,"Забезпечення заходів цивільного захисту, оповіщення та укриття населення",https://zakon.rada.gov.ua/laws/show/5403-17#n142,yes,,,https://zakon.rada.gov.ua/laws/show/5403-17
+N32,LOGU_ART38,38,"Забезпечення законності, громадського порядку та утворення муніципальних формувань",https://zakon.rada.gov.ua/laws/show/280/97-%D0%B2%D1%80#n388,yes,,,https://zakon.rada.gov.ua/laws/show/280/97-%D0%B2%D1%80
+N33,REGULATORY_CODE_ART7,7,Планування діяльності з підготовки проектів регуляторних актів,https://zakon.rada.gov.ua/laws/show/1160-15#n84,yes,,,https://zakon.rada.gov.ua/laws/show/1160-15
+N35,LOGU_ART32,32,"Управління закладами культури, фізкультури і спорту та реалізація молодіжної політики",https://zakon.rada.gov.ua/laws/show/280/97-%D0%B2%D1%80#n322,yes,,,https://zakon.rada.gov.ua/laws/show/280/97-%D0%B2%D1%80
+N37,TRANSPORT_CODE_ART6,6,Організація пасажирських перевезень на міських та приміських автобусних маршрутах,https://zakon.rada.gov.ua/laws/show/2344-14#n64,yes,,,https://zakon.rada.gov.ua/laws/show/2344-14
+N39,ZKU_ART188,188,Здійснення самоврядного контролю за використанням та охороною земель,https://zakon.rada.gov.ua/laws/show/2768-14#n1252,yes,,,https://zakon.rada.gov.ua/laws/show/2768-14
+N40,ZKU_ART12,12,Прийняття рішень про викуп земельних ділянок для суспільних потреб громади,https://zakon.rada.gov.ua/laws/show/2768-14#n91,yes,,,https://zakon.rada.gov.ua/laws/show/2768-14
+N43,LOGU_ART31,31,"Організація будівництва, містобудування та надання вихідних даних на проектування",https://zakon.rada.gov.ua/laws/show/280/97-%D0%B2%D1%80#n311,yes,,,https://zakon.rada.gov.ua/laws/show/280/97-%D0%B2%D1%80
+N44,LOGU_ART34,34,Соціальний захист населення та надання соціальних послуг,https://zakon.rada.gov.ua/laws/show/280/97-%D0%B2%D1%80#n344,yes,,,https://zakon.rada.gov.ua/laws/show/280/97-%D0%B2%D1%80
+N45,LOGU_ART34,34,"Забезпечення зайнятості населення, оплати праці та здійснення контролю у сфері праці",https://zakon.rada.gov.ua/laws/show/280/97-%D0%B2%D1%80#n344,yes,,,https://zakon.rada.gov.ua/laws/show/280/97-%D0%B2%D1%80
+N46,CIVIL_DEFENSE_CODE_ART19,19,"Організація цивільного захисту, запобігання надзвичайним ситуаціям та ліквідація їх наслідків",https://zakon.rada.gov.ua/laws/show/5403-17#n142,yes,,,https://zakon.rada.gov.ua/laws/show/5403-17
+N49,LOGU_ART27,27,Розробка та затвердження програм соціально-економічного і культурного розвитку та цільових програм,https://zakon.rada.gov.ua/laws/show/280/97-%D0%B2%D1%80#n273,yes,,,https://zakon.rada.gov.ua/laws/show/280/97-%D0%B2%D1%80
+N51,LOGU_ART29,29,"Складання проекту місцевого бюджету, забезпечення його виконання та контроль за фінансами",https://zakon.rada.gov.ua/laws/show/280/97-%D0%B2%D1%80#n291,yes,,,https://zakon.rada.gov.ua/laws/show/280/97-%D0%B2%D1%80
