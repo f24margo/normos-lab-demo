@@ -28,3 +28,13 @@ def test_locator_required():
     assert has_specific_locator({"sources": [{"source_id": "A", "locator": "ст. 46"}]})
     cards = {"N01": {"source": "S1", "article": "General"}}
     assert eligible_cards(cards, {"S1": {}}, {"S1": {"confirmed_type": "act", "suggested_type": "act"}}, use_confirmed=True) == []
+
+
+def test_is_official_url():
+    from draw_sample import is_official, text_url, OFFICIAL_OVERRIDES
+    assert is_official("https://zakon.rada.gov.ua/laws/show/2456-17")
+    assert not is_official("https://ips.ligazakon.net/document/T012542")
+    assert not is_official("https://i.factor.ua/ukr/law-24/")
+    assert not is_official("")
+    assert all(is_official(u) for u in OFFICIAL_OVERRIDES.values())
+    assert text_url("BUDGET_CODE_UA", {"BUDGET_CODE_UA": {"url": "https://x"}}) == OFFICIAL_OVERRIDES["BUDGET_CODE_UA"]

@@ -4,10 +4,26 @@
   python3 scripts/draw_sample.py --final    # только если все confirmed_type заполнены -> selected_norms.csv
 """
 import csv, random, sys, os
+from urllib.parse import urlparse
 sys.path.insert(0, os.path.dirname(__file__))
-from card_sources import load_cards, load_sources, source_ids, has_specific_locator
+from card_sources import load_cards, load_sources, source_ids, has_specific_locator, locators
 
 CLS = "experiments/txt-001/source_classification.csv"
+
+# Адреса, заменяющие неофициальные URL в файлах источников (ПРОВЕРИТЬ вручную перед фиксацией протокола).
+OFFICIAL_OVERRIDES = {
+    "CONSTITUTION_MSU": "https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80",
+    "BUDGET_CODE_UA": "https://zakon.rada.gov.ua/laws/show/2456-17",
+    "TAX_CODE_ART265": "https://zakon.rada.gov.ua/laws/show/2755-17",
+}
+
+def is_official(url):
+    """Официальный текст: сайт Верховной Рады (zakon.rada.gov.ua / rada.gov.ua)."""
+    host = urlparse(url or "").netloc.lower()
+    return host == "rada.gov.ua" or host.endswith(".rada.gov.ua")
+
+def text_url(sid, sources):
+    return OFFICIAL_OVERRIDES.get(sid) or (sources.get(sid, {}).get("url") or "")
 
 def read_classification(path=CLS):
     return {r["source_id"]: r for r in csv.DictReader(open(path, encoding="utf-8"))}
@@ -38,9 +54,12 @@ def main(final=False):
     chosen = draw(el)
     out = "experiments/txt-001/selected_norms.csv" if final else "experiments/txt-001/selected_norms_PREVIEW.csv"
     with open(out, "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f); w.writerow(["card_id", "source_id", "title", "source_text_url_date"])
+        w = csv.writer(f)
+        w.writerow(["card_id", "source_id", "locator", "title", "text_url", "url_official", "retrieved_on", "edition"])
         for cid in chosen:
-            w.writerow([cid, ";".join(source_ids(cards[cid])), cards[cid]["title"], ""])
+            sid = source_ids(cards[cid])[0]; url = text_url(sid, sources)
+            w.writerow([cid, ";".join(source_ids(cards[cid])), "; ".join(locators(cards[cid])), cards[cid]["title"],
+                        url, "yes" if is_official(url) else "NO", "", ""])
     total = sum(1 for c in cards if int(c[1:]) <= 51)
     print(f"Подходящих карточек (тип act): {len(el)} из {total}; выбрано {len(chosen)}; файл: {out}")
     if not final: print("ПРЕДПРОСМОТР: основан на suggested_type, для протокола не годится.")
