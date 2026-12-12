@@ -7,9 +7,9 @@ FIELDS = ['Agent', 'Action', 'Object', 'State1', 'State2', 'Context', 'Condition
 
 def prompt(norm):
     form = (R/'annotation_form.md').read_text(encoding='utf-8')
-    rules = form[form.index('Заполняйте'):form.index('| Поле |')].strip()
-    return ('Разложите норму по полям. ' + rules + '\nОтветьте одним объектом JSON с ключами: ' + ', '.join(FIELDS)
-            + '. Все значения — строки.\n\nНорма:\n' + norm)
+    rules = form[form.index('Заповнюйте'):form.index('| Поле |')].strip()
+    return ('Розкладіть норму по полях. ' + rules + '\nДайте відповідь одним об’єктом JSON з ключами: ' + ', '.join(FIELDS)
+            + '. Усі значення — рядки.\n\nНорма:\n' + norm)
 
 def norms():
     for b in (R/'norm_texts.md').read_text(encoding='utf-8').split('## ')[1:]:
