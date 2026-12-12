@@ -5,7 +5,7 @@
 """
 import csv, random, sys, os
 sys.path.insert(0, os.path.dirname(__file__))
-from card_sources import load_cards, load_sources, source_ids
+from card_sources import load_cards, load_sources, source_ids, has_specific_locator
 
 CLS = "experiments/txt-001/source_classification.csv"
 
@@ -13,12 +13,13 @@ def read_classification(path=CLS):
     return {r["source_id"]: r for r in csv.DictReader(open(path, encoding="utf-8"))}
 
 def eligible_cards(cards, sources, cls, use_confirmed, max_n=51):
-    """Карточки N01..N{max_n}, у которых ВСЕ источники имеют тип 'act' и существуют."""
+    """Карточки N01..N{max_n}: источники существуют, ВСЕ имеют тип 'act', у карточки указана конкретная статья/пункт."""
     out = []
     for cid in sorted(cards):
         if int(cid[1:]) > max_n: continue
         ids = source_ids(cards[cid])
         if not ids or any(i not in sources or i not in cls for i in ids): continue
+        if not has_specific_locator(cards[cid]): continue
         col = "confirmed_type" if use_confirmed else "suggested_type"
         types = [(cls[i][col] or "").strip() for i in ids]
         if all(t == "act" for t in types): out.append(cid)

@@ -9,7 +9,7 @@ def test_source_ids_three_schemas():
     assert source_ids({"sources": [{"source_id": "C"}, {"source_id": "D"}]}) == ["C", "D"]
 
 def test_only_act_and_existing_sources():
-    cards = {"N01": {"source": "S1"}, "N02": {"source": "S2"}, "N03": {"source": "MISSING"}, "N60": {"source": "S1"}}
+    cards = {"N01": {"source": "S1", "article": "5"}, "N02": {"source": "S2", "article": "5"}, "N03": {"source": "MISSING", "article": "5"}, "N60": {"source": "S1", "article": "5"}}
     sources = {"S1": {}, "S2": {}}
     cls = {"S1": {"confirmed_type": "act", "suggested_type": "act"}, "S2": {"confirmed_type": "guidance", "suggested_type": "act"}}
     assert eligible_cards(cards, sources, cls, use_confirmed=True) == ["N01"]
@@ -18,3 +18,13 @@ def test_only_act_and_existing_sources():
 def test_draw_is_reproducible_and_sorted():
     el = [f"N{i:02d}" for i in range(1, 40)]
     assert draw(el) == draw(el) == sorted(draw(el)) and len(draw(el)) == 20
+
+
+def test_locator_required():
+    from card_sources import has_specific_locator
+    assert has_specific_locator({"source": "A", "article": "60"})
+    assert not has_specific_locator({"source": "A", "article": "General"})
+    assert not has_specific_locator({"source": "A"})
+    assert has_specific_locator({"sources": [{"source_id": "A", "locator": "ст. 46"}]})
+    cards = {"N01": {"source": "S1", "article": "General"}}
+    assert eligible_cards(cards, {"S1": {}}, {"S1": {"confirmed_type": "act", "suggested_type": "act"}}, use_confirmed=True) == []
