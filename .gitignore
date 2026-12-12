@@ -5,3 +5,5 @@ venv/
 .DS_Store
 *.db
 packages/msu_ua/cards.zip
+
+experiments/txt-001/selected_norms_PREVIEW.csv
