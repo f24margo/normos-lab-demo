@@ -183,8 +183,8 @@
         "S": "NORM road sign 'Entry prohibited' (Ukraine): SHAPE circle; BACKGROUND red; SYMBOL white horizontal bar; TEXT none; MOUNT pole at intersection."
       },
       "norm_source": {
-        "document": "TO_VERIFY: Правила дорожнього руху України, дорожні знаки; ДСТУ 4100 (редакція та пункт вказати)",
-        "verified": false,
+        "document": "ПДР України (постанова КМУ № 1306 від 10.10.2001), розділ 33, знак 3.21; ДСТУ 4100:2021; перевірено 2026-12-12",
+        "verified": true,
         "item": "no entry"
       }
     },
@@ -207,8 +207,8 @@
         "S": "NORM road sign 'Give way' (Ukraine): SHAPE triangle pointing down; BORDER red; INTERIOR white; SYMBOL none; TEXT none; MOUNT pole."
       },
       "norm_source": {
-        "document": "TO_VERIFY: Правила дорожнього руху України, дорожні знаки; ДСТУ 4100 (редакція та пункт вказати)",
-        "verified": false,
+        "document": "ПДР України (постанова КМУ № 1306 від 10.10.2001), розділ 33, знак 2.1; ДСТУ 4100:2021; перевірено 2026-12-12",
+        "verified": true,
         "item": "give way"
       }
     },
@@ -230,8 +230,8 @@
         "S": "NORM road sign 'Maximum speed 50' (Ukraine): SHAPE circle; BORDER red ring; INTERIOR white; TEXT black numerals '50'; MOUNT pole."
       },
       "norm_source": {
-        "document": "TO_VERIFY: Правила дорожнього руху України, дорожні знаки; ДСТУ 4100 (редакція та пункт вказати)",
-        "verified": false,
+        "document": "ПДР України (постанова КМУ № 1306 від 10.10.2001), розділ 33, знак 3.29; ДСТУ 4100:2021; перевірено 2026-12-12",
+        "verified": true,
         "item": "speed limit 50"
       }
     },
@@ -253,8 +253,8 @@
         "S": "NORM road sign 'Pedestrian crossing' (Ukraine): SHAPE square; BACKGROUND blue; INNER white triangle; SYMBOL black pedestrian figure; MOUNT pole."
       },
       "norm_source": {
-        "document": "TO_VERIFY: Правила дорожнього руху України, дорожні знаки; ДСТУ 4100 (редакція та пункт вказати)",
-        "verified": false,
+        "document": "ПДР України (постанова КМУ № 1306 від 10.10.2001), розділ 33, знак 5.35.1, 5.35.2; ДСТУ 4100:2021; перевірено 2026-12-12",
+        "verified": true,
         "item": "pedestrian crossing"
       }
     }
