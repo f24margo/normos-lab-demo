@@ -23,8 +23,8 @@ LAW_VCA,vca_jurisdiction,Закон України «Про військово-�
 LEGAL_POSITION_VA_MSU,martial_law_jurisdiction,Військові адміністрації та місцеві органи влади: правові аспекти розподілу повноважень в у,legal_position,,legal_position,правовой анализ
 LOCAL_TAXES_STRUCTURE,local_taxation_structure,Структура місцевих податків та зборів (Decentralization.ua),guidance,yes,guidance,обзор Decentralization.ua
 LOGU_ART27,strategic_planning,Повноваження у сфері соціально-економічного і культурного розвитку та планування (ст. 27 З,act,,act,
-LOGU_ART28,municipal_property,Повноваження у сфері управління комунальною власністю (ст. 28 ЗУ № 280/97-ВР),act,,act,
-LOGU_ART29,budget_finance,"Повноваження у сфері бюджетю, фінансів і цін (ст. 29 ЗУ № 280/97-ВР)",act,,act,
+LOGU_ART28,budget_finance,"Повноваження у сфері бюджету, фінансів і цін (ст. 28 ЗУ № 280/97-ВР)",act,,act,
+LOGU_ART29,municipal_property,Повноваження у сфері управління комунальною власністю (ст. 29 ЗУ № 280/97-ВР),act,,act,
 LOGU_ART30,public_services,"Повноваження у галузі торгівлі, громадського харчування, побутового обслуговування (ст. 30",act,,act,
 LOGU_ART31,public_services,Повноваження у галузі будівництва та дорожнього господарства (ст. 31 ЗУ № 280/97-ВР),act,,act,
 LOGU_ART32,culture_and_sports,"Повноваження у сфері освіти, охорони здоров’я, культури, фізкультури і спорту (ст. 32 ЗУ №",act,,act,
@@ -51,4 +51,4 @@ URBAN_CODE_ART19,urban_planning,Детальний план території (
 URBAN_CODE_ART29,urban_planning,Умови і обмеження для проектування об’єктів будівництва (ст. 29 ЗУ № 3038-VI),act,,act,
 WIKILEGALAID_LAND_OWNERSHIP,communal_land_ownership_guidance,Право власності на землю територіальних громад (WikiLegalAid),guidance,,guidance,справочная вики-страница
 ZKU_ART12,land_relations,Повноваження рад щодо викупу земельних ділянок для суспільних потреб (ст. 12 ЗКУ № 2768-II,act,,act,
-ZKU_ART188,land_relations,Здійснення самоврядного контролю за використанням та охороною земель (ст. 188 ЗКУ № 2768-I,act,,act,
+ZKU_ART188,land_relations,Здійснення самоврядного контролю за використанням та охороною земель (ст. 189 ЗКУ № 2768-III),act,,act,
